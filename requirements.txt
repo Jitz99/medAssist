@@ -1,0 +1,9 @@
+openai
+google-generativeai
+fastapi
+uvicorn
+gradio
+python-dotenv
+pydantic
+sqlalchemy
+langgraph
